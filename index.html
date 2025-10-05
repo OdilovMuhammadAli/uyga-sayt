@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crud</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="loginSection" class="login-form">
+      <h1>Login</h1>
+      <div class="container">
+        <div class="main">
+          <div class="content">
+            <h2>Log in</h2>
+            <form id="loginForm">
+              <input
+                id="username"
+                class="input-on-css"
+                type="text"
+                placeholder="admin"
+                required
+              />
+              <input
+                id="password"
+                class="input-on-css"
+                type="password"
+                placeholder="KOd:1234"
+                required
+              />
+              <button class="button-login" type="submit">Login</button>
+            </form>
+            <p class="account">
+              You don't have an account? <a href="./index`.html">Register</a>
+            </p>
+          </div>
+          <div class="from-img">
+            <img src="./shrek.jpg" alt="shrek" width="700" height="550" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="mainContent" style="display: none">
+      <form id="form" class="input">
+        <div class="textInputWrapper">
+          <input
+            placeholder="Mashina nomi"
+            name="name"
+            type="text"
+            class="textInput"
+          />
+        </div>
+        <textarea
+          name="description"
+          placeholder="Mashina uchun izoh!"
+        ></textarea>
+        <button id="addButton" class="add-css">Qoshish</button>
+        <button id="editButton">Tahrirlash</button>
+      </form>
+
+      <div class="loader">
+        <div id="loader" data-glitch="Loading..." class="glitch">
+          Loading...
+        </div>
+      </div>
+
+      <ul id="container" class="container-css"></ul>
+      <ul id="toastContainer"></ul>
+
+      <button id="prev">Prev</button>
+      <mark id="currentPage">1</mark>
+      <button id="next">Next</button>
+
+      <template id="cardTemplate">
+        <li class="card">
+          <h2 style="color: azure" class="h2-css"></h2>
+          <p style="color: cornsilk" class="p-css"></p>
+          <button class="delete-js">Delete</button>
+          <button class="edit-js">Edit</button>
+        </li>
+      </template>
+    </div>
+
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
